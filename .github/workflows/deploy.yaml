@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       
       - name: Connect to Kubernetes
-        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/connect-k8s@bc1c57f04bc9ee1b7fa0435096eb36169e1fca31 # main
+        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/connect-k8s@de0b2fb77639933fe3876a0e7c4cb394cd47366d # main
         with:
           kubeconfig: "${{ secrets.KUBECONFIG }}"
           hostname: "${{ vars.KUBERNETES_API_HOSTNAME }}"
@@ -53,10 +53,10 @@ jobs:
         working-directory: charts
 
       - name: Wait for certificate to be ready
-        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/wait-kube-certificate@bc1c57f04bc9ee1b7fa0435096eb36169e1fca31 # main
+        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/wait-kube-certificate@de0b2fb77639933fe3876a0e7c4cb394cd47366d # main
         with:
           name: "openvoting-tls"
 
       - name: Disconnect from Kubernetes
         if: always()
-        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/disconnect-k8s@bc1c57f04bc9ee1b7fa0435096eb36169e1fca31 # main
+        uses: AmyJeanes/Abyss-Infrastructure/.github/actions/disconnect-k8s@de0b2fb77639933fe3876a0e7c4cb394cd47366d # main
