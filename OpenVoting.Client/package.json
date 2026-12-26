@@ -32,8 +32,8 @@
     "@types/w3c-web-usb": "1.0.14",
     "@vitejs/plugin-react": "6.4.0",
     "jsdom": "31.3.0",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
     "typescript": "7.1.2",
     "vite": "npm:rolldown-vite@7.3.1",
     "vitest": "5.1.2"
